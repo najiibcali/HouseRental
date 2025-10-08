@@ -45,7 +45,7 @@ const Footer = () => {
         <div>
           <h3 className="text-xl font-semibold mb-3">Contact Us</h3>
           <p className="text-gray-100">📍 Mogadishu, Somalia</p>
-          <p className="text-gray-100">📞 +252 61 234 5678</p>
+          <p className="text-gray-100">📞 +252 61 393 5156</p>
           <p className="text-gray-100">✉️ info@houserental.so</p>
         </div>
       </div>
